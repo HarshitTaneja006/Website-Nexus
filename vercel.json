@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/go/:slug*",
+      "destination": "https://shortner.croppedzombie.workers.dev/:slug*"
+    }
+  ]
+}
